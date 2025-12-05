@@ -1,0 +1,12 @@
+function cekJawaban() {
+    let jwb = document.getElementById("jawaban").value;
+    let fb = document.getElementById("feedback");
+
+    if (jwb == 42) {
+        fb.innerHTML = "Mantap! 🎉";
+        fb.style.color = "green";
+    } else {
+        fb.innerHTML = "Jangan menyerah! Ayo coba lagi! 💪";
+        fb.style.color = "red";
+    }
+}

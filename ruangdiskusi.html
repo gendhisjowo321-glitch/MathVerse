@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Ruang Diskusi</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container">
+    <h2>Ruang Diskusi</h2>
+
+    <textarea id="pesan" placeholder="Tulis pertanyaan atau pendapatmu..." class="input"></textarea><br>
+    <button class="btn" onclick="tambahPesan()">Kirim</button>
+
+    <h3>Daftar Pesan:</h3>
+    <ul id="daftarPesan"></ul>
+</div>
+
+<script>
+function tambahPesan() {
+    let teks = document.getElementById("pesan").value;
+    if (teks === "") return;
+
+    let li = document.createElement("li");
+    li.textContent = teks;
+
+    document.getElementById("daftarPesan").appendChild(li);
+    document.getElementById("pesan").value = "";
+}
+</script>
+
+</body>
+</html>
